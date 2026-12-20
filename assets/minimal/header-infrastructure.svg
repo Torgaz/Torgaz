@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="560" height="28" viewBox="0 0 560 28">
+     width="560" height="20"
+     viewBox="0 0 560 20">
 
-  <text x="280" y="19"
+  <text x="280" y="14"
         text-anchor="middle"
         font-family="monospace"
         font-size="12"
         font-weight="bold"
-        fill="#C084FC">I N F R A S T R U C T U R E</text>
+        letter-spacing="3"
+        fill="#C084FC">INFRASTRUCTURE &amp; DEVOPS</text>
 
 </svg>

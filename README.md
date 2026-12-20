@@ -1,6 +1,18 @@
+<!-- BEGIN PROFILE HEADER -->
+
+<p align="center">
+  <img src="./assets/minimal/banner.svg" alt="TORGAZ" width="100%" />
+</p>
+
+<p align="center">
+  <i>It works on my machine. That's a you problem. &#128519;</i>
+</p>
+
+<!-- END PROFILE HEADER -->
+
 <!-- BEGIN TECHNOLOGY ECOSYSTEM -->
 <p align="center">
-  <img src="./assets/minimal/header-ecosystem.svg" alt="Technology Ecosystem" width="560" />
+  <img src="./assets/minimal/header-ecosystem.svg" alt="Tech Stack" width="560" />
   <br/>
   <img src="./assets/minimal/separator.svg" alt="" width="560" />
 </p>
