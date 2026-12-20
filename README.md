@@ -1,7 +1,7 @@
 <!-- BEGIN PROFILE HEADER -->
 
 <p align="center">
-  <img src="./assets/minimal/banner-v12.svg" alt="TORGAZ" width="100%" />
+  <img src="./assets/minimal/banner-v12.1.svg" alt="TORGAZ" width="100%" />
 </p>
 
 <p align="center">
