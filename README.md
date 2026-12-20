@@ -48,9 +48,11 @@
 <!-- BEGIN MEMORIAL -->
 
 <p align="center">
+  <a href="https://github.com/DarkSide0fTheCode"><img src="./assets/minimal/memorial-gat.png" alt="GAT" width="110" /></a>
+  <br/>
   <img src="./assets/minimal/memorial-phrase.svg" alt="Giammanzio never dies." width="560" />
   <br/>
-  <a href="https://github.com/DarkSide0fTheCode"><img src="./assets/minimal/memorial-signature.svg" alt="DarkSide0fTheCode" title="DarkSide0fTheCode" width="560" /></a>
+  <a href="https://github.com/DarkSide0fTheCode"><img src="./assets/minimal/memorial-signature-v2.svg" alt="DarkSide0fTheCode" title="DarkSide0fTheCode" width="560" /></a>
 </p>
 
 <!-- END MEMORIAL -->
