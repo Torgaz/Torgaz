@@ -36,7 +36,11 @@
   <img src="./assets/minimal/memorial-phrase.svg" alt="Giammanzio never dies." width="560" />
   <br/>
   <a href="https://github.com/DarkSide0fTheCode"><img src="./assets/minimal/memorial-signature-r13.svg" alt="DarkSide0fTheCode" title="DarkSide0fTheCode" width="653" /></a><br/>
-  <img src="./assets/minimal/memorial-tribute-r14.svg" width="420" alt="I will remember you forever my friend &lt;3"/>
+  <img src="./assets/minimal/memorial-tribute-r17.svg" width="420" alt="I will remember you forever my friend &#9829;"/>
 </p>
 
 <!-- END MEMORIAL -->
+
+<p align="center">
+  <sub><a href="https://www.flaticon.com/free-icon/heart_2995489">Heart icon by Magnific - Flaticon</a></sub>
+</p>
