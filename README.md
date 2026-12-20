@@ -40,7 +40,3 @@
 </p>
 
 <!-- END MEMORIAL -->
-
-<p align="center">
-  <sub><a href="https://www.flaticon.com/free-icon/heart_2995489">Heart icon by Magnific - Flaticon</a></sub>
-</p>
