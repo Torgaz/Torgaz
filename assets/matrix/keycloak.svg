@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="80" height="80" viewBox="0 0 80 80">
+
+  <title>Keycloak</title>
+
+  <defs>
+    <linearGradient id="matrix-neon"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B026FF"/>
+      <stop offset="50%" stop-color="#FF71CE"/>
+      <stop offset="100%" stop-color="#7955FF"/>
+    </linearGradient>
+
+    <linearGradient id="matrix-bg"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#29133D"/>
+      <stop offset="100%" stop-color="#100919"/>
+    </linearGradient>
+
+    <filter id="matrix-glow">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="76" height="76" rx="8"
+        fill="none"
+        stroke="#B026FF"
+        stroke-width="4"
+        opacity="0.8"
+        filter="url(#matrix-glow)"/>
+
+  <rect x="2" y="2" width="76" height="76" rx="8"
+        fill="url(#matrix-bg)"
+        stroke="url(#matrix-neon)"
+        stroke-width="2.4"/>
+
+  <svg fill="#01CDFE" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" x="8" y="8" width="64" height="64" preserveAspectRatio="xMidYMid meet"><title>Keycloak</title><path d="m18.742 1.182-12.493.002C4.155 4.784 2.079 8.393 0 12.002c2.071 3.612 4.162 7.214 6.252 10.816l12.49-.004 3.089-5.404h2.158v-.002H24L23.996 6.59h-2.168zM8.327 4.792h2.081l1.04 1.8-3.12 5.413 3.117 5.403-1.035 1.81H8.327a2047.566 2047.566 0 0 0-4.168-7.204C5.547 9.606 6.937 7.2 8.327 4.792Zm6.241 0 2.086.003c1.393 2.405 2.78 4.813 4.166 7.222l-4.167 7.2h-2.08c-.382-.562-1.038-1.808-1.038-1.808l3.123-5.405-3.124-5.413z" /></svg>
+
+</svg>

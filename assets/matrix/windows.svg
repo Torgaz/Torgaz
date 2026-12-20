@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="80" height="80" viewBox="0 0 80 80">
+
+  <title>Windows</title>
+
+  <defs>
+    <linearGradient id="matrix-neon"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B026FF"/>
+      <stop offset="50%" stop-color="#FF71CE"/>
+      <stop offset="100%" stop-color="#7955FF"/>
+    </linearGradient>
+
+    <linearGradient id="matrix-bg"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#29133D"/>
+      <stop offset="100%" stop-color="#100919"/>
+    </linearGradient>
+
+    <filter id="matrix-glow">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="76" height="76" rx="8"
+        fill="none"
+        stroke="#B026FF"
+        stroke-width="4"
+        opacity="0.8"
+        filter="url(#matrix-glow)"/>
+
+  <rect x="2" y="2" width="76" height="76" rx="8"
+        fill="url(#matrix-bg)"
+        stroke="url(#matrix-neon)"
+        stroke-width="2.4"/>
+
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" x="8" y="8" width="64" height="64" preserveAspectRatio="xMidYMid meet"><path fill="#0078d4" d="M67.328 67.331h60.669V128H67.328zm-67.325 0h60.669V128H.003zM67.328 0h60.669v60.669H67.328zM.003 0h60.669v60.669H.003z" /></svg>
+
+</svg>
