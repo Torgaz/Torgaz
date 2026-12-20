@@ -43,3 +43,14 @@
 </p>
 
 <!-- END TECHNOLOGY ECOSYSTEM -->
+
+
+<!-- BEGIN MEMORIAL -->
+
+<p align="center">
+  <img src="./assets/minimal/memorial-phrase.svg" alt="Giammanzio never dies." width="560" />
+  <br/>
+  <a href="https://github.com/DarkSide0fTheCode"><img src="./assets/minimal/memorial-signature.svg" alt="DarkSide0fTheCode" title="DarkSide0fTheCode" width="560" /></a>
+</p>
+
+<!-- END MEMORIAL -->
