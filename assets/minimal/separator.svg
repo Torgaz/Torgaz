@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="560" height="8" viewBox="0 0 560 8">
+
+  <defs>
+    <linearGradient id="neon">
+      <stop offset="0%" stop-color="#B026FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#B026FF"/>
+      <stop offset="50%" stop-color="#FF71CE"/>
+      <stop offset="75%" stop-color="#01CDFE"/>
+      <stop offset="100%" stop-color="#01CDFE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="3" width="560" height="2" fill="url(#neon)"/>
+
+</svg>
