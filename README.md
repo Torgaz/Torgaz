@@ -1,7 +1,7 @@
 <!-- BEGIN PROFILE HEADER -->
 
 <p align="center">
-  <img src="./assets/minimal/banner-v12.5-r5.svg" alt="TORGAZ" width="100%" />
+  <img src="./assets/minimal/banner-v12.5-r6.svg" alt="TORGAZ" width="100%" />
 <br/>
   <i>It works on my machine. That's a you problem. &#128519;</i>
 <br/>
